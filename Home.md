@@ -10,7 +10,7 @@ This wiki is designed for old and new contributors and CodeAstra developers, who
 
 ## For Mac Users
 
-The installation on macOS is quite straightforward. Follow these steps:
+The installation on macOS is quite straightforward. In your terminal, follow these steps:
 
 1. Clone the repository:
 
@@ -58,7 +58,7 @@ The software was not tested on Windows directly, but you can use **Windows Subsy
 
 ### Step 2: Install Required Packages on WSL
 
-Once you have WSL installed and running, follow these steps to install the necessary packages:
+Once you have WSL installed and running, open WSL (Ubuntu) terminal and follow these steps to install the necessary packages:
 
 1. Update the package list:
 
