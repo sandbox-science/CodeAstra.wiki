@@ -179,8 +179,8 @@ Thank you for your interest in contributing to this project! We appreciate your 
 7. **Fetch Latest Changes & Push Your Changes**:  
    - Before pushing, **sync your branch** with the latest `main` branch:
      ```sh
-     git fetch upstream
-     git merge upstream/main
+     git fetch
+     git merge main
      ```
    - Push your changes to your forked repository:
      ```sh
