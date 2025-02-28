@@ -1,6 +1,12 @@
-Welcome to the CodeAstra wiki!
+# Introduction
+
+## Welcome to the CodeAstra wiki!
+
+This wiki is designed for old and new contributors and CodeAstra developers, who wish to learn everything necessary to easily install and contribute to CodeAstra.
 
 # Installation Guide
+
+> ⚠️ CodeAstra officially support **MacOS** only. Although it should work on **Windows**, it could have unexpected behavior or errors. Consequentially, this guide has been constructed around MacOS.
 
 ## For Mac Users
 
@@ -40,7 +46,7 @@ The software was not tested on Windows directly, but you can use **Windows Subsy
 
 ### Step 1: Install WSL
 
-1. Open **PowerShell** as Administrator and run the following command to install WSL:
+1. Open **PowerShell** as Administrator and run the following command to install WSL (Ubuntu):
 
    ```bash
    wsl --install
