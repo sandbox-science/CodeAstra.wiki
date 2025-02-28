@@ -119,3 +119,72 @@ After installing the required packages, you can now clone the repository and bui
    ```
 
 This will compile the software inside WSL, and you should be able to use it as you would on a native Linux system.
+
+# Contribution Guidelines
+
+Thank you for your interest in contributing to this project! We appreciate your support and efforts in making this project better. Please follow the guidelines below to ensure a smooth contribution process.
+
+## How to Contribute
+
+1. **Fork the Repository**: Click the "Fork" button at the top right of the repository page to create a copy of the repository in your account.
+2. **Clone the Repository**: Clone your forked repository to your local machine using:
+   ```sh
+   git clone https://github.com/sandbox-science/CodeAstra.git
+   ```
+
+   > [!TIP]
+   >
+   > Follow the [installation guide](#installation-guide) for detailed instructions.
+
+3. **Create a New Branch**: Before making changes, create a new branch for your work:
+   ```sh
+   git checkout -b feature-or-bugfix-name
+   ```
+4. **Make Your Changes**: Implement your feature or fix the bug while following the coding standards and best practices.
+5. **Test Your Changes**: Ensure that your changes do not break existing functionality.
+6. **Commit Your Changes**: Write clear and concise commit messages.
+   ```sh
+   git commit -m "Add feature/fix bug - short description"
+   ```
+7. **Push Your Changes**: Push your changes to your forked repository.
+   ```sh
+   git push origin feature-or-bugfix-name
+   ```
+8. **Create a Pull Request**: Submit a pull request (PR) to the main repository with a detailed description of your changes.
+
+## Code Style
+
+- Follow the project's existing coding style and conventions.
+- Ensure your code is well-documented and easy to understand.
+- Use meaningful commit messages.
+
+## Issues
+
+- Before opening a new issue, check if it has already been reported.
+- Provide detailed information when creating an issue.
+
+## Reporting Bugs
+
+If you find a bug, please:
+- Open an issue and provide steps to reproduce the problem.
+- Include screenshots or error logs if applicable.
+- Suggest possible solutions if you have any.
+
+## Feature Requests
+
+If you have an idea for a new feature:
+- Open an issue with a clear and detailed explanation of the feature.
+- Describe the problem that the feature will solve.
+- Provide any relevant references or examples.
+
+## Code of Conduct
+
+By contributing to this project, you agree to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please be respectful and considerate of others in the community.
+
+## Licensing
+
+By contributing, you agree that your contributions will be licensed under the same license as the project.
+
+---
+
+Thank you for your contributions! 🚀
