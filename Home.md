@@ -120,6 +120,24 @@ After installing the required packages, you can now clone the repository and bui
 
 This will compile the software inside WSL, and you should be able to use it as you would on a native Linux system.
 
+# Development Guide
+
+### Project Structure
+
+```
+CodeAstra
+  ├── build         # Build output directory
+  ├── CodeAstra.app # Application bundle (macOS)
+  ├── include       # Header files
+  ├── resource      # UI and other resources
+  └── src           # Source code
+```
+
+### Coding Standards
+- Follow modern C++ best practices (C++17 or later).
+- Use consistent naming conventions.
+- Comment your code where necessary.
+
 # Contribution Guidelines
 
 Thank you for your interest in contributing to this project! We appreciate your support and efforts in making this project better. Please follow the guidelines below to ensure a smooth contribution process.
@@ -129,27 +147,53 @@ Thank you for your interest in contributing to this project! We appreciate your 
 1. **Fork the Repository**: Click the "Fork" button at the top right of the repository page to create a copy of the repository in your account.
 2. **Clone the Repository**: Clone your forked repository to your local machine using:
    ```sh
-   git clone https://github.com/sandbox-science/CodeAstra.git
+   git clone https://github.com/your-username/CodeAstra.git
    ```
-
-> [!TIP]
+> [!TIP]  
 > Follow the [installation guide](#installation-guide) for detailed instructions.
 
 3. **Create a New Branch**: Before making changes, create a new branch for your work:
    ```sh
    git checkout -b feature-or-bugfix-name
    ```
-4. **Make Your Changes**: Implement your feature or fix the bug while following the coding standards and best practices.
-5. **Test Your Changes**: Ensure that your changes do not break existing functionality.
-6. **Commit Your Changes**: Write clear and concise commit messages.
-   ```sh
-   git commit -m "Add feature/fix bug - short description"
-   ```
-7. **Push Your Changes**: Push your changes to your forked repository.
-   ```sh
-   git push origin feature-or-bugfix-name
-   ```
-8. **Create a Pull Request**: Submit a pull request (PR) to the main repository with a detailed description of your changes.
+
+4. **Make Your Changes**:  
+   - Follow the existing **project structure** and keep your code **modular**.
+   - **Document your code** with comments where necessary.
+   - **Avoid committing unnecessary files** (e.g., compiled binaries, logs).
+   - Add modified or new files before committing:
+     ```sh
+     git add src/new_feature.cpp include/new_feature.h
+     ```
+
+5. **Test Your Changes**:  
+   - Run the build process and test your feature or bug fix.
+   - Ensure that your changes do not break existing functionality.
+
+6. **Commit Your Changes**:  
+   - Use a **clear and concise** commit message:
+     ```sh
+     git commit -m "Add feature/fix bug - short description"
+     ```
+
+7. **Fetch Latest Changes & Push Your Changes**:  
+   - Before pushing, **sync your branch** with the latest `main` branch:
+     ```sh
+     git fetch upstream
+     git merge upstream/main
+     ```
+   - Push your changes to your forked repository:
+     ```sh
+     git push origin feature-or-bugfix-name
+     ```
+   - If it’s your first time pushing, set the upstream branch:
+     ```sh
+     git push --set-upstream origin feature-or-bugfix-name
+     ```
+
+8. **Create a Pull Request**:  
+   - Submit a pull request (PR) to the main repository.
+   - Provide a **detailed description** of your changes.
 
 ## Code Style
 
