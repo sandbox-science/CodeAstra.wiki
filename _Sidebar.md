@@ -1,0 +1,22 @@
+- **[Introduction](#introduction)**
+  - [Welcome to the CodeAstra wiki!](#welcome-to-the-codeastra-wiki)
+  
+- **[Installation Guide](#installation-guide)**
+  - [For Mac Users](#for-mac-users)
+    - [Clone the repository](#clone-the-repository)
+    - [Change into the project directory](#change-into-the-project-directory)
+    - [Run `make` to install dependencies](#run-make-to-install-dependencies)
+    - [Open the app with `open CodeAstra.app`](#open-the-app-with-open-codeastraapp)
+    - [Create a Desktop Shortcut (optional)](#create-a-desktop-shortcut-optional)
+  - [For Windows Users (Recommended: Use WSL)](#for-windows-users-recommended-use-wsl)
+    - **[Step 1: Install WSL](#step-1-install-wsl)**
+      - [Install WSL (Ubuntu) via PowerShell](#install-wsl-ubuntu-via-powershell)
+      - [Restart your computer](#restart-your-computer)
+    - **[Step 2: Install Required Packages on WSL](#step-2-install-required-packages-on-wsl)**
+      - [Update package list](#update-package-list)
+      - [Install `make`, `cmake`, `g++`, and essential dependencies](#install-make-cmake-g-and-essential-dependencies)
+      - [Install Qt development libraries](#install-qt-development-libraries)
+    - **[Step 3: Clone the Repository and Build the Software](#step-3-clone-the-repository-and-build-the-software)**
+      - [Clone the repository](#clone-the-repository-1)
+      - [Change into the project directory](#change-into-the-project-directory-1)
+      - [Run `make` to build and install](#run-make-to-build-and-install)
