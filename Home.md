@@ -1,5 +1,3 @@
-# Introduction
-
 ## Welcome to the CodeAstra wiki!
 
 This wiki is designed for old and new contributors and CodeAstra developers, who wish to learn everything necessary to easily install and contribute to CodeAstra.
