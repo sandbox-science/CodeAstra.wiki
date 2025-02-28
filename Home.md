@@ -178,7 +178,7 @@ If you have an idea for a new feature:
 
 ## Code of Conduct
 
-By contributing to this project, you agree to adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please be respectful and considerate of others in the community.
+By contributing to this project, you agree to adhere to our [Code of Conduct](https://github.com/sandbox-science/CodeAstra/blob/main/CODE_OF_CONDUCT.md). Please be respectful and considerate of others in the community.
 
 ## Licensing
 
