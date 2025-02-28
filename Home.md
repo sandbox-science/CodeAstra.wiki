@@ -4,7 +4,9 @@ This wiki is designed for old and new contributors and CodeAstra developers, who
 
 # Installation Guide
 
-> ⚠️ CodeAstra officially support **MacOS** only. Although it should work on **Windows** using **WSL**, it could have unexpected behavior or errors. Consequentially, this guide has been constructed around MacOS.
+> [!IMPORTANT]
+>
+> CodeAstra officially support **MacOS** only. Although it should work on **Windows** using **WSL**, it could have unexpected behavior or errors. Consequentially, this guide has been constructed around MacOS.
 
 ## For Mac Users
 
@@ -32,7 +34,9 @@ The installation on macOS is quite straightforward. Follow these steps:
    ```bash
    open CodeAstra.app
    ```
-You will also be prompted if you want to create a Desktop Shortcut. If you enter y or Y, you will have a shortcut on your computer Desktop.
+> [!NOTE]
+>
+> You will also be asked if you want to create a Desktop shortcut. If you enter 'y' or 'Y', a shortcut will be created on your computer's desktop.
 
 This will compile the software and install everything you need to get started.
 
