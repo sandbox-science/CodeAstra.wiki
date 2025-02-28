@@ -132,9 +132,8 @@ Thank you for your interest in contributing to this project! We appreciate your 
    git clone https://github.com/sandbox-science/CodeAstra.git
    ```
 
-   > [!TIP]
-   >
-   > Follow the [installation guide](#installation-guide) for detailed instructions.
+> [!TIP]
+> Follow the [installation guide](#installation-guide) for detailed instructions.
 
 3. **Create a New Branch**: Before making changes, create a new branch for your work:
    ```sh
