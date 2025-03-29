@@ -21,7 +21,7 @@ extensions: [ext1, ext2, ext3]
 > You can have multiple file extensions in the same YAML file, but all the configuration from that file will be applied to every file in the extension list. This is useful if the languages have the same syntax highlight patterns.
 
 ### Syntax Categories
-Each category defines a specific type of syntax element (e.g., keywords, comments, strings) and how it should be highlighted.
+Each category defines under `keywords` has a specific type of syntax element (e.g., keywords, comments, strings) and how it should be highlighted.
 
   **Example Structure**:
   ```yaml
