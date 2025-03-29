@@ -25,11 +25,12 @@ Each category defines a specific type of syntax element (e.g., keywords, comment
 
   **Example Structure**:
   ```yaml
-  categoryName:
-    - regex: "your-regex-pattern"
-      color: "#RRGGBB" # Hexadecimal color code for the matched text 
-      bold: "true"     # Optional: Makes the text bold
-      italic: "true"   # Optional: Makes the text italicized
+  keywords:
+    categoryName:
+      - regex: "your-regex-pattern"
+        color: "#RRGGBB" # Hexadecimal color code for the matched text 
+        bold: "true"     # Optional: Makes the text bold
+        italic: "true"   # Optional: Makes the text italicized
   ```
 One category can have multiple regular expressions defined. As long as you maintain the same structure (``regex``, ``color``), it will be fine (see existing file for example).
 ### Common Categories
