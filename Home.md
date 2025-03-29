@@ -8,6 +8,8 @@ This wiki is designed for old and new contributors and CodeAstra developers, who
 >
 > CodeAstra officially support **MacOS** only. Although it should work on **Windows** using **WSL**, it could have unexpected behavior or errors. Consequentially, this guide has been constructed around MacOS.
 
+Scroll down for Windows/WSL installation.
+
 ## For Mac Users
 
 The installation on macOS is quite straightforward. Open your **terminal**, and follow these steps:
@@ -32,7 +34,7 @@ The installation on macOS is quite straightforward. Open your **terminal**, and 
 4. Run the following in your terminal to open the app:
 
    ```bash
-   open CodeAstra.app
+   ./CodeAstra
    ```
 > [!NOTE]
 >
@@ -126,15 +128,16 @@ This will compile the software inside WSL, and you should be able to use it as y
 
 ```
 CodeAstra
-  ├── build         # Build output directory
-  ├── CodeAstra.app # Application bundle (macOS)
-  ├── include       # Header files
-  ├── resource      # UI and other resources
-  └── src           # Source code
+  ├── build           # Build output directory
+  ├── config          # YAML Files for syntax highlighter
+  ├── include         # Header files
+  ├── resource        # UI and other resources
+  ├── src             # Source code
+  └── tests           # Unit Test files
 ```
 
 ### Coding Standards
-- Follow modern C++ best practices (C++17 or later).
+- Follow modern C++ best practices (C++20 or later).
 - Use consistent naming conventions.
 - Comment your code where necessary.
 
