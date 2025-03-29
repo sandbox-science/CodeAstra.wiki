@@ -1,4 +1,4 @@
-# Explanation of *.syntax.yaml in `config/`
+# Dynamic Syntax Highlighting via ``*.syntax.yaml`` in `config/`
 If you want to add a new syntax highlighter configuration for a language that we do not support, yet. You can add a ``*.syntax.yaml`` file in the ``config/`` directory. You will not have to re-build nor re-install the software to use it. As long as you are running the software from the root directory, it will dynamically load the new files or edition into the editor.
 
 The ``*.syntax.yaml`` files defines syntax highlighting rules for a specific file type. You can add any regular expression (**Regex**) to any existing file to help use extend the current syntax highlioghting. 
