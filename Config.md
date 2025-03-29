@@ -62,3 +62,5 @@ Below are common categories you might encounter or want to add:
 - Use Meaningful Colors: Choose colors that are visually distinct and align with common syntax highlighting themes.
 - Test Changes: Verify your changes by testing them on various files to ensure the regex patterns work as expected.
 - Document Additions: Add comments to explain complex regex patterns or new categories for future maintainability.
+
+If you need hexadecimal code color, we are using this website https://colorcodes.io/ for the current one used.
