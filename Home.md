@@ -34,13 +34,10 @@ The installation on macOS is quite straightforward. Open your **terminal**, and 
 4. Run the following in your terminal to open the app:
 
    ```bash
-   ./CodeAstra
+   make run
    ```
-> [!NOTE]
->
-> You will also be asked if you want to create a Desktop shortcut. If you enter 'y' or 'Y', a shortcut will be created on your computer's desktop.
 
-This will compile the software and install everything you need to get started. You may need to install cmake. Once installed, run ``make uninstall`` and re-run ``make`` one more time.
+This will compile the software and install everything you need to get started. You may need to install CMake. Once installed, run ``make clean`` and re-run ``make`` one more time.
 
 ---
 
